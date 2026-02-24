@@ -120,7 +120,7 @@ YoutubeProject/
 ### 1️⃣ Clone Repository
 
 ```bash
-git clone https://github.com/snehalbolke13/YoutubeProject.git
+git clone https://github.com/kolisaurabh005/yourtube1.0.git
 cd YoutubeProject
 ```
 
@@ -182,22 +182,22 @@ The project can be deployed on:
 ## 📸 Screenshots
 
 **Screenshot 1: Home Page**
-![image alt](https://github.com/snehalbolke13/YoutubeProject/blob/cf29193b9896a7be13d2ff82e1ba209abb5349a0/photo.png)
+![image alt](https://github.com/user-attachments/assets/74aa90c3-f14f-44e9-a498-b5bafef8731f)
 
 **Screenshot 2: video Page**
-![image alt](https://github.com/snehalbolke13/YoutubeProject/blob/41b1c66918c0e8d2edcb3ec1fffc072c4b74d688/youtube_video.png)
+![image alt](https://github.com/user-attachments/assets/af03733c-390d-4d77-b3a1-4fc7ab2332d9)
 
 **TASK 1:Comment Section Enhancements**
 
-https://github.com/user-attachments/assets/3209013b-2f9d-4f05-a539-a574b18a5cfa
+https://github.com/user-attachments/assets/1280eb86-bda9-4dc2-8b10-243f72bede5f
 
 **TASK 2 :Custom Video Player Gestures**
 
-https://github.com/user-attachments/assets/4157dc1b-e876-4613-8808-77a5bba402dc
+https://github.com/user-attachments/assets/f159570b-f230-4676-aabd-1292c11e4c20
 
 **TASK 3:VoIP Video Calling Feature**
 
-https://github.com/user-attachments/assets/a9bfd471-922b-4180-864f-0b9794d15d9d
+https://github.com/user-attachments/assets/0b6ac9f2-c74f-4670-a16c-77666af5164f
 
 ## 📚 Learning Purpose
 
@@ -224,8 +224,8 @@ Contributions are welcome!
 
 ## 👩‍💻 Author
 
-**Snehal Bolke**
-GitHub: https://github.com/snehalbolke13
+**Saurabh Koli**
+GitHub: https://github.com/kolisaurabh005/yourtube1.0.git
 
 ---
 
